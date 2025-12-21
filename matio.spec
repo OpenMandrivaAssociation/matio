@@ -11,6 +11,11 @@ License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://sourceforge.net/projects/matio/
 Source0:	https://sourceforge.net/projects/matio/files/%{name}-%{version}.tar.gz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	doxygen
 BuildRequires:	ghostscript
 BuildRequires:	texlive
