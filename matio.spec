@@ -5,7 +5,7 @@
 
 Summary:	MAT File I/O Library
 Name:		matio
-Version:	1.5.23
+Version:	1.5.30
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
